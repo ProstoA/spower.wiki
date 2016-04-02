@@ -1,1 +1,1 @@
-# Dependency Injection # 
+Welcome to the spower wiki!
